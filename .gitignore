@@ -1,0 +1,3 @@
+# Ignorera byggda filer och beroenden
+dist/
+node_modules/
